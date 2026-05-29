@@ -45,7 +45,7 @@
   flex: 0.2;
   display: flex;
   align-items: center;
-  gap: 15px;
+  gap: 2px;
   flex: 0 0 auto; /* cố định kích thước */
 }
 
@@ -285,6 +285,7 @@
   transition: 0.2s;
   box-shadow: 0 2px 8px rgba(0,0,0,0.08);
   margin-right: 30px;
+  color: black;
 }
 
 .meeting-btn-header:hover {
@@ -324,6 +325,7 @@
 .message-btn-header {
   outline: none;
   border: none;
+  color: black;
 }
 
 .message-btn-header:focus,

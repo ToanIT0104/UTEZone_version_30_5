@@ -14,6 +14,8 @@ import { useLocation } from "react-router-dom";
 import logochat from "../../../../assets/logochat.png";
 import useConversations from "../chat/useConversation";
 import ChatDialog from "../chat/ChatDialog";
+import VideoCameraFrontIcon from "@mui/icons-material/VideoCameraFront";
+import ForumIcon from '@mui/icons-material/Forum';
 
 const HeaderSide = () => {
   const [searchText, setSearchText] = useState("");
@@ -121,26 +123,25 @@ const HeaderSide = () => {
         </div>
 
         <div className="header-right">
-          <button className="meeting-btn-header">
-            <img
-              src={meeting_logo}
-              alt="Chat"
-              onClick={() => {
-                const token = localStorage.getItem("token");
+          <button
+            className="meeting-btn-header"
+            onClick={() => {
+              const token = localStorage.getItem("token");
 
-                window.open(
-                  `http://localhost:3000/channel.html?token=${token}`,
-                  "_blank",
-                );
-              }}
-            />
+              window.open(
+                `http://localhost:3000/channel.html?token=${token}`,
+                "_blank",
+              );
+            }}
+          >
+            <VideoCameraFrontIcon />
           </button>
 
           <button
             className="message-btn-header"
             onClick={() => setOpenMessage(true)}
           >
-            <img src={logochat} alt="Chat" />
+            <ForumIcon />
 
             {/* ✅ Chỉ hiển thị khi load xong và có tin mới */}
             {!loading && unreadCount > 0 && (

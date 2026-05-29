@@ -40,9 +40,6 @@ const ConversationList: React.FC<Props> = ({ list, selected, onSelect }) => {
     <div className="conv-list-container">
       <div className="message_header">
         Tin nhắn
-        <button className="btn-add-mesage">
-          <AddIcon />
-        </button>
       </div>
       {list.map((c) => {
         const isActive = c.other_email === selected;
